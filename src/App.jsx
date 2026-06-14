@@ -9,6 +9,7 @@ import Contact from "./pages/Contact";
 import Gallery from "./pages/Gallery";
 import Blog from "./pages/Blog";
 import Experience from "./pages/Experience";
+import Services from "./pages/Services";
 // import Now from "./pages/Now";
 
 function App() {
@@ -33,6 +34,8 @@ function App() {
           <Route path="/articles"   element={<Blog />} />
           <Route path="/experience"   element={<Experience />} />
           {/* <Route path="/now"   element={<Now />} /> */}
+          <Route path="/services"   element={<Services />} />
+
         </Routes>
       </main>
    
@@ -67,6 +70,7 @@ function App() {
                   h: "Life",
                   links: [
                     ["Experience", "/experience"], 
+                    ["Services", "/services"], 
                     // ["Now", "/now"],              
                   ],
                 },

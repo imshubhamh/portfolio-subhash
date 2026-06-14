@@ -13,9 +13,9 @@ const platforms = [
   { icon: FaTwitter,  label:"Twitter",   href:"https://twitter.com/iamsinghsubhash",                     color:"#1da1f2" },
   { icon: FaWhatsapp, label:"WhatsApp",  href:"https://wa.me/916395401189",                              color:"#25d366" },
   { icon: MdEmail,    label:"Gmail",     href:"mailto:sseffort@gmail.com",                               color:"#ea4335" },
-  { icon: FaInstagram,label:"Instagram", href:"https://instagram.com",                                   color:"#e1306c" },
+  { icon: FaInstagram,label:"Instagram", href:"https://instagram.com/shubhamh__",                        color:"#e1306c" },
   { icon: FaFacebook, label:"Facebook",  href:"https://facebook.com",                                    color:"#1877f3" },
-  { icon: FaYoutube,  label:"YouTube",   href:"https://youtube.com",                                     color:"#ff0000" },
+  { icon: FaYoutube,  label:"YouTube",   href:"https://youtube.com/sseffort",                            color:"#ff0000" },
   { icon: FaTelegram, label:"Telegram",  href:"https://t.me",                                            color:"#2ca5e0" },
   { icon: Globe,      label:"Website",   href:"https://portfolio.spyiweb.com",                           color:"#0071e3" },
 ];

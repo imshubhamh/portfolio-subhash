@@ -134,7 +134,7 @@ const Skills = () => {
       </div>
 
       {/* LeetCode stats panel */}
-      <div className="card p-5">
+      {/* <div className="card p-5">
         <div className="flex items-center justify-between mb-4">
           <h3 className="t-title text-[#1d1d1f] dark:text-[#f5f5f7]">Coding Stats</h3>
           <span className="badge badge-orange">LeetCode</span>
@@ -162,7 +162,7 @@ const Skills = () => {
         <p className="t-footnote mt-3 text-center">
           Live data integration available on request.
         </p>
-      </div>
+      </div> */}
 
     </div>
   );

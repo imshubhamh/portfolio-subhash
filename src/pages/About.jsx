@@ -28,7 +28,7 @@ const About = () => (
         {/* Avatar + CTAs */}
         <div className="flex items-end justify-between -mt-7 mb-3">
           <div className="relative">
-            <div className="w-[82px] h-[82px] lg:h-[100px] lg:w-[100px] md:h-[100px] md:w-[100px] rounded-[14px] overflow-hidden"
+            <div className="w-[82px] h-[82px]  md:h-[80px] md:w-[80px] lg:h-[90px] lg:w-[90px] rounded-[14px] overflow-hidden"
                  style={{ border:"3px solid white", boxShadow:"0 1px 4px rgba(0,0,0,0.12)" }}>
               <img src={avatar} alt="Subhash Sagar" className="w-full h-full object-cover" />
             </div>
@@ -48,7 +48,7 @@ const About = () => (
         {/* Name */}
         <h1 className="t-title text-[#1d1d1f] dark:text-[#f5f5f7] mb-0.5">Subhash Sagar</h1>
         <p className="t-callout text-[#6e6e73] dark:text-[#98989f] mb-2">
-          MERN Stack Developer
+          Software Developer (MERN)
         </p>
 
         {/* Meta */}
