@@ -1,4 +1,5 @@
 import { Code2, Server, Smartphone, Users, ArrowUpRight, Terminal, GitBranch, MapPin, Mail, Phone, Download } from "lucide-react";
+import { Helmet } from "react-helmet-async";
 import { FaGithub, FaLinkedin, FaInstagram } from "react-icons/fa";
 import avatar from "../assets/portfolio/profile-1.png";
 
@@ -18,6 +19,16 @@ const specializations = [
 
 const About = () => (
   <div className="enter space-y-4">
+    <Helmet>
+      <title>Subhash Sagar Singh — Full Stack Developer | MERN Stack Developer</title>
+      <meta name="description" content="Subhash Sagar Singh is a Full Stack Developer specializing in MERN stack applications, building scalable REST APIs and polished user interfaces." />
+      <link rel="canonical" href="https://portfolio-subhash-ecru.vercel.app/" />
+      <meta property="og:title" content="Subhash Sagar Singh — Full Stack Developer" />
+      <meta property="og:description" content="Full Stack Developer specializing in MERN stack applications, building scalable REST APIs and polished user interfaces." />
+      <meta property="og:url" content="https://portfolio-subhash-ecru.vercel.app/" />
+      <meta property="og:image" content="https://portfolio-subhash-ecru.vercel.app/src/assets/portfolio/profile-1.png" />
+      <meta name="twitter:card" content="summary_large_image" />
+    </Helmet>
 
     {/* ── LinkedIn-style profile card ─── */}
     <div className="card overflow-hidden">

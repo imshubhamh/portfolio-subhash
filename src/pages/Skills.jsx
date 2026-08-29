@@ -8,6 +8,7 @@ import { FaCss3Alt, FaCode } from "react-icons/fa";
 import { VscVscode } from "react-icons/vsc";
 import { TbApi } from "react-icons/tb";
 import { BsShieldLock } from "react-icons/bs";
+import { Helmet } from "react-helmet-async";
 
 const allSkills = [
   /* Frontend */
@@ -48,6 +49,16 @@ const Skills = () => {
 
   return (
     <div className="enter space-y-5">
+
+      <Helmet>
+        <title>Skills — Subhash Sagar Singh | MERN Stack Developer</title>
+        <meta name="description" content="Technical skills and expertise of Subhash Sagar Singh — React, Node.js, MongoDB, Tailwind CSS, and more." />
+        <link rel="canonical" href="https://portfolio-subhash-ecru.vercel.app/skills" />
+        <meta property="og:title" content="Skills — Subhash Sagar Singh" />
+        <meta property="og:description" content="Technical skills and expertise of Subhash Sagar Singh — React, Node.js, MongoDB, Tailwind CSS, and more." />
+        <meta property="og:url" content="https://portfolio-subhash-ecru.vercel.app/skills" />
+        <meta property="og:image" content="https://portfolio-subhash-ecru.vercel.app/src/assets/portfolio/profile-1.png" />
+      </Helmet>
 
       {/* Header */}
       <div>

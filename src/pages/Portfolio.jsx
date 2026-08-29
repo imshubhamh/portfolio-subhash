@@ -6,6 +6,7 @@ import {
 } from "react-icons/si";
 import { FaCertificate } from "react-icons/fa";
 import portfolioData from "../data/portfolioData";
+import { Helmet } from "react-helmet-async";
 
 const cats = ["All", "Web development", "UI/UX", "Certificates"];
 
@@ -43,6 +44,16 @@ const Portfolio = () => {
 
   return (
     <div className="enter space-y-5">
+
+      <Helmet>
+        <title>Portfolio — Subhash Sagar Singh | Full Stack Developer</title>
+        <meta name="description" content="Selected projects and case studies by Subhash Sagar Singh — MERN Stack Developer. Includes web apps, UI/UX, and deployments." />
+        <link rel="canonical" href="https://portfolio-subhash-ecru.vercel.app/portfolio" />
+        <meta property="og:title" content="Portfolio — Subhash Sagar Singh" />
+        <meta property="og:description" content="Selected projects and case studies by Subhash Sagar Singh — MERN Stack Developer." />
+        <meta property="og:url" content="https://portfolio-subhash-ecru.vercel.app/portfolio" />
+        <meta property="og:image" content="https://portfolio-subhash-ecru.vercel.app/src/assets/portfolio/profile-1.png" />
+      </Helmet>
 
       {/* Header */}
       <div>

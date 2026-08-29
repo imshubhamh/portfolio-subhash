@@ -169,6 +169,7 @@
 
 import { useState, useMemo } from "react";
 import { X } from "lucide-react";
+import { Helmet } from "react-helmet-async";
 
 // Dummy fallback image
 const fallbackImg =
@@ -240,6 +241,16 @@ const Gallery = () => {
 
   return (
     <div className="enter space-y-5">
+
+      <Helmet>
+        <title>Gallery — Subhash Sagar Singh</title>
+        <meta name="description" content="Visual collection of project screenshots, office moments, and industry visits by Subhash Sagar Singh." />
+        <link rel="canonical" href="https://portfolio-subhash-ecru.vercel.app/gallery" />
+        <meta property="og:title" content="Gallery — Subhash Sagar Singh" />
+        <meta property="og:description" content="Visual collection of project screenshots, office moments, and industry visits by Subhash Sagar Singh." />
+        <meta property="og:url" content="https://portfolio-subhash-ecru.vercel.app/gallery" />
+        <meta property="og:image" content="https://portfolio-subhash-ecru.vercel.app/src/assets/portfolio/profile-1.png" />
+      </Helmet>
 
       {/* Header */}
       <div>

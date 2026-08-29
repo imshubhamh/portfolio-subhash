@@ -5,6 +5,7 @@ import {
   FaInstagram, FaFacebook, FaYoutube, FaTelegram,
 } from "react-icons/fa";
 import { MdEmail } from "react-icons/md";
+import { Helmet } from "react-helmet-async";
 
 /* All social platform cards */
 const platforms = [
@@ -32,6 +33,15 @@ const Contact = () => {
 
   return (
     <div className="enter space-y-5">
+      <Helmet>
+        <title>Contact — Subhash Sagar Singh</title>
+        <meta name="description" content="Contact Subhash Sagar Singh for freelance projects, full-time roles, or collaborations. Email: subhashsagar.dev@gmail.com" />
+        <link rel="canonical" href="https://portfolio-subhash-ecru.vercel.app/contact" />
+        <meta property="og:title" content="Contact — Subhash Sagar Singh" />
+        <meta property="og:description" content="Contact Subhash Sagar Singh for freelance projects, full-time roles, or collaborations." />
+        <meta property="og:url" content="https://portfolio-subhash-ecru.vercel.app/contact" />
+        <meta property="og:image" content="https://portfolio-subhash-ecru.vercel.app/src/assets/portfolio/profile-1.png" />
+      </Helmet>
       <div>
         <span className="t-label text-[#0071e3] dark:text-[#2997ff]">Let's connect</span>
         <h1 className="t-headline text-[#1d1d1f] dark:text-[#f5f5f7] mt-1">Contact</h1>

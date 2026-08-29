@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Helmet } from "react-helmet-async";
 import { BookOpen, Briefcase, ArrowUpRight, ChevronDown, ChevronUp, Download, ExternalLink } from "lucide-react";
 import { educationData, experienceData } from "../data/resumeData";
 
@@ -13,6 +14,16 @@ const Resume = () => {
 
   return (
     <div className="enter space-y-6">
+
+      <Helmet>
+        <title>Resume — Subhash Sagar Singh | Full Stack Developer</title>
+        <meta name="description" content="Download the resume of Subhash Sagar Singh, a MERN Stack Developer with experience in building production web applications." />
+        <link rel="canonical" href="https://portfolio-subhash-ecru.vercel.app/resume" />
+        <meta property="og:title" content="Resume — Subhash Sagar Singh" />
+        <meta property="og:description" content="Download the resume of Subhash Sagar Singh, a MERN Stack Developer with experience in building production web applications." />
+        <meta property="og:url" content="https://portfolio-subhash-ecru.vercel.app/resume" />
+        <meta property="og:image" content="https://portfolio-subhash-ecru.vercel.app/src/assets/portfolio/profile-1.png" />
+      </Helmet>
 
       {/* Header */}
       <div className="flex flex-wrap items-center justify-between gap-3">

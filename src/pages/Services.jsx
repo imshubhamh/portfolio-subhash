@@ -7,6 +7,7 @@ import {
   CheckCircle2,
   ArrowRight,
 } from "lucide-react";
+import { Helmet } from "react-helmet-async";
 
 const services = [
   {
@@ -115,6 +116,15 @@ const process = [
 const Services = () => {
   return (
     <div className="enter space-y-6">
+      <Helmet>
+        <title>Services — Web Development & Consulting | Subhash Sagar</title>
+        <meta name="description" content="Freelance web development and consulting services offered by Subhash Sagar — MERN Stack, e-commerce, SaaS, and custom platforms." />
+        <link rel="canonical" href="https://portfolio-subhash-ecru.vercel.app/services" />
+        <meta property="og:title" content="Services — Subhash Sagar" />
+        <meta property="og:description" content="Freelance web development and consulting services offered by Subhash Sagar." />
+        <meta property="og:url" content="https://portfolio-subhash-ecru.vercel.app/services" />
+        <meta property="og:image" content="https://portfolio-subhash-ecru.vercel.app/src/assets/portfolio/profile-1.png" />
+      </Helmet>
       {/* Hero */}
       <div>
         <span className="t-label text-[#0071e3] dark:text-[#2997ff]">

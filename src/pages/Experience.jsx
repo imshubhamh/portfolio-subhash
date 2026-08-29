@@ -1,4 +1,5 @@
 import { ArrowUpRight, Calendar, MapPin } from "lucide-react";
+import { Helmet } from "react-helmet-async";
 import { experienceData } from "../data/resumeData";
 
 /* Dot */
@@ -26,6 +27,16 @@ const Experience = () => {
 
   return (
     <div className="enter space-y-10">
+
+      <Helmet>
+        <title>Experience — Subhash Sagar Singh</title>
+        <meta name="description" content="Professional experience and developer growth timeline of Subhash Sagar Singh, MERN Stack Developer." />
+        <link rel="canonical" href="https://portfolio-subhash-ecru.vercel.app/experience" />
+        <meta property="og:title" content="Experience — Subhash Sagar Singh" />
+        <meta property="og:description" content="Professional experience and developer growth timeline of Subhash Sagar Singh." />
+        <meta property="og:url" content="https://portfolio-subhash-ecru.vercel.app/experience" />
+        <meta property="og:image" content="https://portfolio-subhash-ecru.vercel.app/src/assets/portfolio/profile-1.png" />
+      </Helmet>
 
       {/* Header */}
       <div>
