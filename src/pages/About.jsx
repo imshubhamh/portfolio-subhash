@@ -110,7 +110,7 @@ const About = () => (
         </p>
         <p className="t-body text-[#6e6e73] dark:text-[#98989f]">
           Also conducted{" "}
-          <a href="https://drive.google.com/file/d/15kiXIdXHPNmYPCbRIc7KSCCegNnyXXkQ/view?usp=sharing"
+          <a href="https://drive.google.com/file/d/1QHoe-FrZkMAEufS1j2YYCJ8sbWWNccw7/view"
              target="_blank" rel="noopener noreferrer"
              className="text-[#0071e3] dark:text-[#2997ff] hover:underline inline-flex items-center gap-0.5 font-medium">
             350+ technical interviews <ArrowUpRight size={11}/>
