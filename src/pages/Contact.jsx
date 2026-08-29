@@ -10,10 +10,9 @@ import { MdEmail } from "react-icons/md";
 const platforms = [
   { icon: FaGithub,   label:"GitHub",    href:"https://github.com/imshubhamh",                           color:"#1d1d1f", darkColor:"#ebebf0" },
   { icon: FaLinkedin, label:"LinkedIn",  href:"https://www.linkedin.com/in/subhash-sagar-817882321/",    color:"#0a66c2" },
-  { icon: FaTwitter,  label:"Twitter",   href:"https://twitter.com/iamsinghsubhash",                     color:"#1da1f2" },
+  { icon: FaInstagram,label:"Instagram", href:"https://www.instagram.com/shubhamh__",                   color:"#E1306C" },
   { icon: FaWhatsapp, label:"WhatsApp",  href:"https://wa.me/916395401189",                              color:"#25d366" },
-  { icon: MdEmail,    label:"Gmail",     href:"mailto:sseffort@gmail.com",                               color:"#ea4335" },
-  { icon: FaInstagram,label:"Instagram", href:"https://instagram.com/shubhamh__",                        color:"#e1306c" },
+  { icon: MdEmail,    label:"Gmail",     href:"mailto:subhashsagar.dev@gmail.com",                         color:"#ea4335" },
   { icon: FaFacebook, label:"Facebook",  href:"https://facebook.com",                                    color:"#1877f3" },
   { icon: FaYoutube,  label:"YouTube",   href:"https://youtube.com/sseffort",                            color:"#ff0000" },
   { icon: FaTelegram, label:"Telegram",  href:"https://t.me",                                            color:"#2ca5e0" },
@@ -44,7 +43,7 @@ const Contact = () => {
         <p className="t-caption mb-4 max-w-sm mx-auto" style={{ color:"#98989f" }}>
           Full-time roles, freelance projects, or interesting collaborations.
         </p>
-        <a href="mailto:sseffort@gmail.com" className="btn-primary justify-center">
+        <a href="mailto:subhashsagar.dev@gmail.com" className="btn-primary justify-center">
           <Mail size={12} /> Email me directly
         </a>
       </div>
@@ -52,7 +51,7 @@ const Contact = () => {
       {/* Contact info cards */}
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
         {[
-          { icon:Mail,   label:"Email",    val:"sseffort@gmail.com", href:"mailto:sseffort@gmail.com" },
+          { icon:Mail,   label:"Email",    val:"subhashsagar.dev@gmail.com", href:"mailto:subhashsagar.dev@gmail.com" },
           { icon:Phone,  label:"Phone",    val:"+91 6395401189",     href:"tel:+916395401189" },
           { icon:MapPin, label:"Location", val:"Chandigarh, India",  href:null },
         ].map(({ icon:Icon, label, val, href }) => (

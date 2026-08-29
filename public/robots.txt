@@ -1,0 +1,6 @@
+# robots.txt for portfolio
+# Production robots.txt — points to live sitemap
+User-agent: *
+Allow: /
+
+Sitemap: https://portfolio-subhash-ecru.vercel.app/sitemap.xml

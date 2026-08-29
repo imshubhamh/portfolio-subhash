@@ -1,5 +1,5 @@
 import { Mail, Phone, MapPin, X, Download, ExternalLink } from "lucide-react";
-import { FaGithub, FaLinkedin, FaTwitter } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaInstagram } from "react-icons/fa";
 import avatar from "../assets/portfolio/profile-1.png";
 
 const Sidebar = ({ sidebarOpen, setSidebarOpen }) => (
@@ -35,7 +35,7 @@ const Sidebar = ({ sidebarOpen, setSidebarOpen }) => (
            style={{ boxShadow: "0 4px 20px rgba(0,113,227,0.2)" }}>
         <div className="w-24 h-24 rounded-[20px] overflow-hidden">
           <a href="https://www.linkedin.com/in/subhash-sagar-817882321/" target="_blank" rel="noopener noreferrer">
-            <img src={avatar} alt="Subhash Sagar" className="w-full h-full object-cover" />
+            <img src={avatar} alt="Portrait of Subhash Sagar Singh, Full Stack Developer" className="w-full h-full object-cover" />
           </a>
         </div>
         {/* Status dot */}
@@ -53,7 +53,7 @@ const Sidebar = ({ sidebarOpen, setSidebarOpen }) => (
 
       {/* Quick stats */}
       <div className="grid grid-cols-3 gap-2 w-full mt-5">
-        {[["1.5y","Exp"],["350+","Interviews"],["10+","Projects"]].map(([v,l]) => (
+        {[["2.5y","Exp"],["350+","Interviews"],["10+","Projects"]].map(([v,l]) => (
           <div key={l} className="text-center py-2.5 rounded-[12px] bg-[#f5f5f7] dark:bg-[#2c2c2e]">
             <div className="font-bold text-[15px] text-[#0071e3] dark:text-[#2997ff] tracking-tight">{v}</div>
             <div className="t-footnote mt-0.5">{l}</div>
@@ -67,7 +67,7 @@ const Sidebar = ({ sidebarOpen, setSidebarOpen }) => (
     {/* Contact */}
     <div className="px-6 py-5 space-y-3.5">
       {[
-        { icon: Mail, label: "Email", val: "sseffort@gmail.com", href: "mailto:sseffort@gmail.com" },
+        { icon: Mail, label: "Email", val: "subhashsagar.dev@gmail.com", href: "mailto:subhashsagar.dev@gmail.com" },
         { icon: Phone, label: "Phone", val: "+91 6395401189", href: "tel:+916395401189" },
         { icon: MapPin, label: "Location", val: "Chandigarh, India", href: null },
       ].map(({ icon: Icon, label, val, href }) => (
@@ -95,7 +95,7 @@ const Sidebar = ({ sidebarOpen, setSidebarOpen }) => (
         {[
           { icon: FaGithub, href: "https://github.com/imshubhamh", label: "GitHub" },
           { icon: FaLinkedin, href: "https://www.linkedin.com/in/subhash-sagar-817882321/", label: "LinkedIn" },
-          { icon: FaTwitter, href: "https://twitter.com/iamsinghsubhash", label: "Twitter" },
+          { icon: FaInstagram, href: "https://www.instagram.com/shubhamh__", label: "Instagram" },
         ].map(({ icon: Icon, href, label }) => (
           <a key={label} href={href} target="_blank" rel="noopener noreferrer" title={label}
              className="w-10 h-10 flex items-center justify-center rounded-[12px]
@@ -110,7 +110,7 @@ const Sidebar = ({ sidebarOpen, setSidebarOpen }) => (
 
     {/* Resume CTA */}
     <div className="px-6 mt-auto pb-6">
-      <a href="https://drive.google.com/file/d/1QHoe-FrZkMAEufS1j2YYCJ8sbWWNccw7/view?usp=sharing"
+      <a href="https://drive.google.com/file/d/15kiXIdXHPNmYPCbRIc7KSCCegNnyXXkQ/view?usp=sharing"
          target="_blank" rel="noopener noreferrer"
          className="btn-primary w-full justify-center text-[14px] py-3">
         <Download size={13} />

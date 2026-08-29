@@ -20,7 +20,7 @@ const Resume = () => {
           <span className="t-label text-[#0071e3] dark:text-[#2997ff]">Career</span>
           <h1 className="t-headline text-[#1d1d1f] dark:text-[#f5f5f7] mt-1">Resume</h1>
         </div>
-        <a href="https://drive.google.com/file/d/1NvIHdQA4n38xX9npnDv1NH4Kf_675a69/view?usp=sharing"
+        <a href="https://drive.google.com/file/d/15kiXIdXHPNmYPCbRIc7KSCCegNnyXXkQ/view?usp=sharing"
            target="_blank" rel="noopener noreferrer" className="btn-primary">
           <Download size={12} /> Download CV
         </a>
@@ -42,14 +42,14 @@ const Resume = () => {
           <h3 className="t-callout text-[#1d1d1f] dark:text-[#f5f5f7]">Subhash Sagar — Resume</h3>
           <p className="t-caption text-[#6e6e73] dark:text-[#98989f]">MERN Stack Developer · Updated 2026</p>
           <div className="flex gap-2 mt-2">
-            <a href="https://drive.google.com/file/d/1NvIHdQA4n38xX9npnDv1NH4Kf_675a69/view?usp=sharing"
-               target="_blank" rel="noopener noreferrer" className="btn-primary">
-              <ExternalLink size={11} /> View
-            </a>
-            <a href="https://drive.google.com/file/d/1NvIHdQA4n38xX9npnDv1NH4Kf_675a69/view?usp=sharing"
-               target="_blank" rel="noopener noreferrer" className="btn-secondary">
-              <Download size={11} /> Download
-            </a>
+              <a href="https://drive.google.com/file/d/15kiXIdXHPNmYPCbRIc7KSCCegNnyXXkQ/view?usp=sharing"
+                 target="_blank" rel="noopener noreferrer" className="btn-primary">
+                <ExternalLink size={11} /> View
+              </a>
+              <a href="https://drive.google.com/file/d/15kiXIdXHPNmYPCbRIc7KSCCegNnyXXkQ/view?usp=sharing"
+                 target="_blank" rel="noopener noreferrer" className="btn-secondary">
+                <Download size={11} /> Download
+              </a>
           </div>
         </div>
       </div>

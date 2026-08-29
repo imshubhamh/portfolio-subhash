@@ -176,49 +176,49 @@ const fallbackImg =
 
 const items = [
   {
-    src: "https://drive.google.com/thumbnail?id=1yl1Lvs_1lm6AdwgijqPdNnzIbmAqqjkj&sz=w2000",
+    src: "https://drive.google.com/uc?export=view&id=1yl1Lvs_1lm6AdwgijqPdNnzIbmAqqjkj",
     title: "Office Tour",
     cat: "Office Tour",
     catClass: "badge-blue",
   },
   {
-    src: "https://drive.google.com/thumbnail?id=1i0Z9IdSWVTqNJxlUr0UNXXHlFkSb015v&sz=w2000",
+    src: "https://drive.google.com/uc?export=view&id=1i0Z9IdSWVTqNJxlUr0UNXXHlFkSb015v",
     title: "Industry Visit",
     cat: "Industry Visit",
     catClass: "badge-blue",
   },
   {
-    src: "https://drive.google.com/thumbnail?id=1hlMpILe6WDpajWHCKuUppgiCcfCol4V2&sz=w2000",
+    src: "https://drive.google.com/uc?export=view&id=1hlMpILe6WDpajWHCKuUppgiCcfCol4V2",
     title: "Professional Experience",
     cat: "Professional",
     catClass: "badge-purple",
   },
   {
-    src: "https://drive.google.com/thumbnail?id=1PnS8FzEHIexbVRSCVmhRKMJ6jBKwNqLl&sz=w2000",
+    src: "https://drive.google.com/uc?export=view&id=1PnS8FzEHIexbVRSCVmhRKMJ6jBKwNqLl",
     title: "Work Culture",
     cat: "Work Culture",
     catClass: "badge-purple",
   },
   {
-    src: "https://drive.google.com/thumbnail?id=1KECI2q8-rxRUt1GCcWkqq1ZYdCSZE54D&sz=w2000",
+    src: "https://drive.google.com/uc?export=view&id=1KECI2q8-rxRUt1GCcWkqq1ZYdCSZE54D",
     title: "Movie Day Out",
     cat: "Experience",
     catClass: "badge-orange",
   },
   {
-    src: "https://drive.google.com/thumbnail?id=1SomGH1F_ju2oG8So5iuoMNlME34HolGK&sz=w2000",
+    src: "https://drive.google.com/uc?export=view&id=1SomGH1F_ju2oG8So5iuoMNlME34HolGK",
     title: "Lunch Day Out",
     cat: "Experience",
     catClass: "badge-orange",
   },
   {
-    src: "https://drive.google.com/thumbnail?id=11mIrQ3qDQjCapd8wA1JFPYna4_7b2qZU&sz=w2000",
+    src: "https://drive.google.com/uc?export=view&id=11mIrQ3qDQjCapd8wA1JFPYna4_7b2qZU",
     title: "Team Gathering",
     cat: "Professional",
     catClass: "badge-purple",
   },
   {
-    src: "https://drive.google.com/thumbnail?id=1CsS2Yof3t5JhlxVxj_Z3xqCvgKfR_LM0&sz=w2000",
+    src: "https://drive.google.com/uc?export=view&id=1CsS2Yof3t5JhlxVxj_Z3xqCvgKfR_LM0",
     title: "Office Moments",
     cat: "Work Culture",
     catClass: "badge-purple",
@@ -257,15 +257,15 @@ const Gallery = () => {
 <div className="card p-3">
   <p className="t-callout mb-3">Office Moments</p>
 
-  <iframe
-    src="https://drive.google.com/file/d/1XEfHU1JyJH08FjTv-PMGBVjYe00oFV0t/preview"
-    width="100%"
-    height="420"
-    loading="lazy"
-    allow="autoplay"
-    className="rounded-[12px]"
-    title="Office Moments"
-  />
+  {/* Replaced embedded Drive preview iframe with a linked thumbnail to avoid loading Google Drive preview scripts */}
+  <a href="https://drive.google.com/file/d/1XEfHU1JyJH08FjTv-PMGBVjYe00oFV0t/preview" target="_blank" rel="noopener noreferrer" className="block">
+    <img
+      src={items.find((it) => it.title === "Office Moments")?.src || fallbackImg}
+      alt="Office Moments"
+      loading="lazy"
+      className="rounded-[12px] w-full h-auto object-cover"
+    />
+  </a>
 </div>
 
 

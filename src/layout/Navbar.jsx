@@ -28,7 +28,7 @@ const Navbar = () => {
 
         {/* Logo / name */}
         <span className="font-semibold text-[14px] text-[#1d1d1f] dark:text-[#f5f5f7] tracking-tight">
-          Subhash Sagar
+          Portfolio
         </span>
 
         {/* Desktop nav pills */}
@@ -63,17 +63,7 @@ const Navbar = () => {
             {dark ? <Sun size={15} /> : <Moon size={15} />}
           </button>
 
-          {/* Resume CTA */}
-          <a
-            href="https://drive.google.com/file/d/1NvIHdQA4n38xX9npnDv1NH4Kf_675a69/view?usp=sharing"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hidden sm:flex btn-primary"
-          >
-            <Download size={12} />
-            Resume
-          </a>
-
+          {/* Resume CTA removed per request */}
           {/* Mobile hamburger */}
           <button
             onClick={() => setMobileOpen(o => !o)}
@@ -107,14 +97,7 @@ const Navbar = () => {
               {item.name}
             </NavLink>
           ))}
-          <a
-            href="https://drive.google.com/file/d/1QHoe-FrZkMAEufS1j2YYCJ8sbWWNccw7/view?usp=sharing"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-primary mt-1 justify-center"
-          >
-            <Download size={12} /> Download Resume
-          </a>
+          {/* Mobile resume CTA removed */}
         </div>
       )}
     </header>

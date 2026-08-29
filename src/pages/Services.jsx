@@ -151,7 +151,7 @@ const Services = () => {
         </p>
 
         <a
-          href="mailto:sseffort@gmail.com"
+          href="mailto:subhashsagar.dev@gmail.com"
           className="btn-primary justify-center"
         >
           Start a Project
@@ -324,7 +324,7 @@ const Services = () => {
         </p>
 
         <a
-          href="mailto:sseffort@gmail.com"
+          href="mailto:subhashsagar.dev@gmail.com"
           className="btn-primary justify-center inline-flex items-center gap-2"
         >
           Let's Talk

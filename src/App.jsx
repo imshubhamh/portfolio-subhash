@@ -61,7 +61,7 @@ function App() {
                   h: "Work",
                   links: [
                     ["Portfolio", "/portfolio"],
-                    ["Gallery", "/gallery"],
+                    // ["Gallery", "/gallery"],
                     ["Articles", "/articles"],
                     ["Contact", "/contact"],
                   ],
@@ -79,7 +79,7 @@ function App() {
                   links: [
                     ["GitHub", "https://github.com/imshubhamh"],
                     ["LinkedIn", "https://www.linkedin.com/in/subhash-sagar-817882321/"],
-                    ["Twitter", "https://twitter.com/iamsinghsubhash"],
+                    ["Instagram", "https://www.instagram.com/shubhamh__"],
                     ["WhatsApp", "https://wa.me/916395401189"],
                   ],
                 },
